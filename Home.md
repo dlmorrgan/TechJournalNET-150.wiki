@@ -5,6 +5,7 @@ These are the instructions for the tech journals so I can refer back.
 For each of your lab assignments in NET-150, you will be asked to add an entry to your tech 
 journal containing the following information:
 <br>
+<br>
  A brief (one sentence) summary describing what you did in the lab.
 <br>
  Any commands or instructions that you found useful and will need to use again in the 

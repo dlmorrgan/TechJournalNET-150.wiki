@@ -1,6 +1,5 @@
 _**1/23/22 Lab 1 Tech-Journal**_
 ***
-
 **Lab 1-1: Network Connectivity Testing**
 <br>
 <br>
@@ -11,7 +10,7 @@ _**1/23/22 Lab 1 Tech-Journal**_
 3 I did not run into any major snags during this lab, most of this I already knew. 
 <br>
 ***
-<br>
+
 **Tech Journal Questions for Lab:**
 <br>
 Record the following for the ipconfig, ping, tracert, and nslookup commands:
@@ -40,6 +39,8 @@ Using each are basically the same, you type in the command and it will give you 
 <br>
 To open a command prompt on windows you hit the search bar at the bottom left, type in CMD and if you need, you can right click and hit run as administrator.
 <br>
-(you can also type in CMD in the top address bar of file explorer to open a command prompt in specific folders ;) ) 
+You can also type in CMD in the top address bar of file explorer to open a command prompt in specific folders ;)
+<br>
+<br>
 ***
 ---David Morgan---

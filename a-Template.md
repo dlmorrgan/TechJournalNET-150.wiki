@@ -1,4 +1,4 @@
-_**((x/xx/22)) ((Lab x)) Tech-Journal**_
+_**((x/xx/22)) ((Entry x)) Tech-Journal**_
 ***
 
 **((lab name))**

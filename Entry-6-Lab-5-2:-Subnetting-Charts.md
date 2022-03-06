@@ -17,11 +17,11 @@ First I would find the amount of people who will be connecting to the network, a
 <br>
 **How would you determine the broadcast address**
 <br>
-The broadcast address is
+The broadcast address is the last available address in a subnet, 
 <br>
 **How would you determine the range of usable IP addresses?**
 <br>
-
+You would take the difference between the subnet address (all binary 0) and the broadcast address (all binary 1) 
 
 ***
 ---David Morgan---

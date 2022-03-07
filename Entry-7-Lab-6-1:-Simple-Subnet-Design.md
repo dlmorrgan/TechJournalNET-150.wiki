@@ -1,4 +1,4 @@
-_**3/06/22 Entry 6 Tech-Journal**_
+_**3/06/22 Entry 7 Tech-Journal**_
 ***
 
 **Lab 6-1: Simple Subnet Design**

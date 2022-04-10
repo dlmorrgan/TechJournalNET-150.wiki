@@ -1,4 +1,4 @@
-_**4/10/22 Entry ? Tech-Journal**_
+_**4/10/22 Entry 10 Tech-Journal**_
 ***
 
 **((lab name))**
